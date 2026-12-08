@@ -5,7 +5,7 @@
 I'm a Software Engineer with 3+ years of experience building scalable mobile and web applications across banking, e-commerce, and healthcare domains. I specialize in creating end-to-end solutions from system architecture to cloud deployment.
 
 ### 🔭 Currently Working On
-- Production-ready banking and fintech applications at BenchMatrix
+- Production-ready banking and fintech applications at beyn
 - Mobile and web solutions using Flutter, Angular, and Spring Boot
 - Secure REST APIs and management dashboards
 
